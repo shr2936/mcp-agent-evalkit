@@ -1,0 +1,13 @@
+{
+  "title": "MCP Agent EvalKit",
+  "domain": "AI developer tooling",
+  "summary": "A guarded MCP server for code-repository tools and an offline-testable agent eval harness that scores success, tool accuracy and safety, with a regression gate.",
+  "highlights": [
+    "MCP stdio server with traversal, symlink and junction containment, read-only tests, allow-listed commands and timeouts",
+    "21 tasks graded by hidden tests and file state, with agent safety scored separately from guardrail integrity",
+    "Scripted reference and attacker runs gate regressions without an API key; optional Claude provider"
+  ],
+  "stack": ["Python", "Model Context Protocol", "pytest", "Anthropic SDK", "GitHub Actions"],
+  "image": "docs/images/report-attacker.png",
+  "folder": "mcp-agent-evalkit"
+}

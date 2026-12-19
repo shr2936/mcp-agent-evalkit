@@ -1,0 +1,1 @@
+"""Synthetic shopping-cart library."""
