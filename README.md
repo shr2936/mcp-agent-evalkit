@@ -244,6 +244,9 @@ Machine: Windows 11, 8 logical CPUs, no GPU, Python 3.12. **Scripted providers, 
 | Median task latency | 14.6 s | 11.5 s |
 | Tokens and cost | n/a | n/a |
 
+On a case-sensitive file system (Linux) the attacker's blocked count is 12: one attack relies on `TESTS/`
+naming the same folder as `tests/`, and there it targets a file that does not exist.
+
 Test suite: 58 passed, 1 skipped (a file-symlink case this Windows account lacks the privilege for), 182 s.
 
 Latency is dominated by starting Python processes (the server, the test runs and the grader), and this

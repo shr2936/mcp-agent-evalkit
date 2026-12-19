@@ -1,0 +1,2 @@
+# Fixture files are compared byte for byte, so keep LF line endings on every platform.
+* text=auto eol=lf
